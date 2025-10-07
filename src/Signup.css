@@ -1,0 +1,50 @@
+.parentdiv{
+    height: 100vh;
+    background-color: rgb(115, 135, 152);
+    padding-top: 30px;
+   
+}
+.childdiv{
+    background-color: white;
+    width: 30%;
+    height: 90vh;
+    margin-left: 75vh;
+    /* padding-top: 5vh; */
+    justify-items:center ;
+    border-radius: 8px;
+}
+.signupbutton{
+    background-color: rgb(6, 6, 251);
+    height: 35px;
+    width: 45vh;
+    border-radius: 8px;
+    margin-top: 3vh;
+    font-size: 23px;
+}
+.signupbutton:hover{
+    background-color: rgb(32, 32, 181);
+}
+label{
+   font-size: 25px;
+  
+}
+input{
+    border: 3px solid rgb(118, 106, 106);
+    border-radius: 7px;
+    margin-bottom: 2vh;
+}
+.gotologin{
+    font-size: 25px;
+    text-decoration: underline;
+
+}
+.buttonptag{
+    margin-left: 12vh;
+    /* margin-top: 3vh; */
+    font-size: 20px;
+}
+h2{
+    font-size: 30px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+}

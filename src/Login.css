@@ -1,0 +1,52 @@
+.parentdivlogin{
+    height: 100vh;
+    background-color: rgb(115, 135, 152);
+    padding-top: 30px;
+   
+}
+.childdivlogin{
+    background-color: white;
+    width: 30%;
+    height: 55vh;
+    margin-left: 75vh;
+    /* padding-top: 5vh; */
+    justify-items:center ;
+    border-radius: 8px;
+}
+
+label{
+   font-size: 25px;
+  
+}
+input{
+    border: 3px solid rgb(118, 106, 106);
+    border-radius: 7px;
+    margin-bottom: 2vh;
+}
+
+h2{
+    font-size: 30px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+}
+.loginbutton{
+    background-color:  rgb(6, 6, 251);
+     height: 37px;
+    width: 45vh;
+    border-radius: 8px;
+    margin-top: 3vh;
+    font-size: 21px;
+}
+.loginbutton:hover{
+    background-color:  rgb(32, 32, 181);
+}
+.gotosignup{
+    text-decoration: underline;
+    margin-top: 10px;
+}
+.buttonptagsignup{
+    margin-top: 10px;
+    font-size: 22px;
+    /* margin-left: 30px; */
+    padding-left: 80px;
+}
